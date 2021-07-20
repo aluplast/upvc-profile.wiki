@@ -1,0 +1,9 @@
+uPVC window frames are a singular construction alternative that provide proven durability and performance.
+PVC is an incredibly versatile polymer used for a huge range of building products from potable water pressure pipes to power cables and hygienic hospital flooring. The 'u' in uPVC simply means un-plasticised PVC. This means the polymer is in a hard, rigid form instead of flexible or soft.
+
+uPVC is a perfect material for long-lasting, low maintenance, thermally efficient windows. It is these key features that have led to uPVC windows being the foremost popular choice in Europe and America for many years . In India, they need around 20 years. But it's only more recently that their popularity has begun to grow as homeowners and builders alike are trying to find better products and materials to construct more energy efficient homes.
+Unlike alternative, traditional materials for frames, uPVC is water and salt resistant and thermally non-conductive so it can withstand the extremes of heat , cold, wind, rain, and snow easily warping, corroding, rotting, peeling, chipping or flaking. uPVC provides an all-round, more durable option.
+This makes uPVC windows low maintenance and straightforward to take care of . Although they are the hottest as white profiles, they're available in modern colours. Whether white or coloured, uPVC window frames won't need painting or sealing, significantly reducing maintenance over their lifetime. They can be easily cleaned with water and detergent.
+Aluplast uPVC profiles are of worldwide standards with Indian environment in consideration that provides consumers extra confidence that they will resist the tough India sun, meaning uPVC windows made from Aluplast uPVC profiles are a troublesome , durable, and sustainable window option that deliver a high level of energy efficiency and performance.
+
+
